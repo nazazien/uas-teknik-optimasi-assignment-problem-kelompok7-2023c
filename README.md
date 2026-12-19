@@ -22,9 +22,9 @@ uas-teknik-optimasi-assignment-problem-kelompok7-2023c/
 │
 ├── README.md
 ├── Simulasi_Assignment_Problem_2025.pdf
-├── UAS_TO_Kelompok07.pdf
+├── UAS_TO_Kelompok07-Perhitungan Manual.xlsx
 ├── UAS_TO_Kelompok07-Source Code.ipynb
-└── UAS_TO_Kelompok07-Perhitungan Manual.xlsx
+└── UAS_TO_Kelompok07.pdf
 ```
 
 ## Tools dan Library
@@ -53,9 +53,9 @@ Berdasarkan implementasi komputasional menggunakan Python, diperoleh alokasi pen
 
 | No. | Nama | NIM |
 |---|---|---|
-| 1 | Naza Sulthoniyah Wahda | 230315540261 |
-| 2 | Salsabilla Indah Rahmawati | 230315541932 |
-| 3 | Maysahayu Artika Maharani | 230315542143 |
+| 1 | Naza Sulthoniyah Wahda | 23031554026 |
+| 2 | Salsabilla Indah Rahmawati | 23031554193 |
+| 3 | Maysahayu Artika Maharani | 23031554214 |
 
 ## Dokumentasi
 
