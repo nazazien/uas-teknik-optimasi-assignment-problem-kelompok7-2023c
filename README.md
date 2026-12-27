@@ -24,7 +24,8 @@ uas-teknik-optimasi-assignment-problem-kelompok7-2023c/
 ├── Simulasi_Assignment_Problem_2025.pdf
 ├── UAS_TO_Kelompok07-Perhitungan Manual.xlsx
 ├── UAS_TO_Kelompok07-Source Code.ipynb
-└── UAS_TO_Kelompok07.pdf
+├── UAS_TO_Kelompok07.pdf
+└── UAS_TO_Kelompok07_REV.pdf #Laporan Revisi
 ```
 
 ## Tools dan Library
